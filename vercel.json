@@ -15,9 +15,7 @@
   "functions": {
     "index.js": {
       "maxDuration": 60,
-      "includeFiles": [
-        "node_modules/cycletls/dist/*"
-      ]
+      "includeFiles": "node_modules/cycletls/dist/*"
     }
   }
 }
